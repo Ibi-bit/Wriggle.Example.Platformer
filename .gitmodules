@@ -1,0 +1,3 @@
+[submodule "Modules/Wriggle.Core"]
+	path = Modules/Wriggle.Core
+	url = https://github.com/Ibi-bit/Wriggle.Core.git
